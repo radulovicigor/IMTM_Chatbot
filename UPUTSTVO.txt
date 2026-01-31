@@ -1,0 +1,65 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    IMTM CHATBOT - UPUTSTVO ZA INSTALACIJU                    ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════════
+KORAK 1: Instaliraj Node.js (ako već nemaš)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Idi na: https://nodejs.org/
+2. Preuzmi LTS verziju (preporučeno)
+3. Instaliraj sa default opcijama
+4. Restartuj računar
+
+Za provjeru otvori Command Prompt i ukucaj: node --version
+Trebalo bi da vidiš verziju (npr. v20.10.0)
+
+
+═══════════════════════════════════════════════════════════════════════════════
+KORAK 2: Podesi API ključ
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Otvori fajl ".env" u Notepad-u
+2. Pored "OPENAI_API_KEY=" upiši svoj OpenAI API ključ
+   Primjer: OPENAI_API_KEY=sk-proj-abc123...
+3. Sačuvaj fajl
+
+
+═══════════════════════════════════════════════════════════════════════════════
+KORAK 3: Pokreni chatbot
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Dupli klik na "POKRENI.bat"
+2. Prvi put će instalirati zavisnosti (1-2 minuta)
+3. Kad vidiš "Ready", otvori browser
+4. Idi na: http://localhost:3000
+
+
+═══════════════════════════════════════════════════════════════════════════════
+ČESTA PITANJA
+═══════════════════════════════════════════════════════════════════════════════
+
+P: Kako zaustaviti chatbot?
+O: U command prompt prozoru pritisni CTRL+C
+
+P: Chatbot ne radi, šta da radim?
+O: Provjeri da li je .env fajl ispravno popunjen sa API ključem
+
+P: Kako dodati nove dokumente?
+O: Kontaktiraj administratora - potrebna je reindeksacija
+
+P: Port 3000 je zauzet?
+O: Zatvori drugi program koji koristi port 3000, ili restartuj računar
+
+
+═══════════════════════════════════════════════════════════════════════════════
+KONTAKT ZA PODRŠKU
+═══════════════════════════════════════════════════════════════════════════════
+
+Email: projects@imtm.me
+
+
+
+
+
+
